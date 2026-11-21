@@ -1,0 +1,13 @@
+# data is generated locally and is too large for GitHub
+data/
+*.csv
+*.parquet
+*.json
+
+# environments and caches
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# secrets
+.env
